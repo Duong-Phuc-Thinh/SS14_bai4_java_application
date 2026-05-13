@@ -1,0 +1,28 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+group = 'com.rikkei'
+version = '1.0.0'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'org.hibernate.orm:hibernate-core:6.6.13.Final'
+    implementation 'com.h2database:h2:2.3.232'
+    implementation 'org.slf4j:slf4j-simple:2.0.17'
+    implementation 'jakarta.persistence:jakarta.persistence-api:3.1.0'
+}
+
+application {
+    mainClass = 'com.rikkei.ecommerce.Main'
+}
